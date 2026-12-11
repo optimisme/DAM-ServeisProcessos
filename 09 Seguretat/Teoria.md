@@ -39,8 +39,8 @@ Normalment es guarden a:
 | ----------------- | ---------------------------------------- |
 | `id_rsa`          | 🔐 Clau privada                          |
 | `id_rsa.pub`      | 🔓 Clau pública                          |
-| `authorized_keys` | Claus públiques autoritzades per accedir |
-| `known_hosts`     | Hosts coneguts                           |
+| `authorized_keys` | Claus públiques autoritzades per accedir al compte d'usuari de la màquina actual mitjançant connexions remotes. |
+| `known_hosts`     | Claus públiques dels servidors remots als quals ens hem connectat i que hem acceptat com a fiables. |
 
 ---
 
